@@ -1,0 +1,4 @@
+Acc_no,amount,currency,effective_from,effective_to,employee_emp_id,createdAt,createdBy,modifiedAt,modifiedBy
+1,50000,INR,2025-01-01,,1,,,
+2,60000,INR,2025-01-01,,2,,,
+3,45000,INR,2025-02-01,,3,,,

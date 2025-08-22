@@ -1,0 +1,14 @@
+POST http://localhost:43181/my-service/Departments
+Content-Type: application/json
+
+ {
+    "dept_id" : "102",
+  "name": "Sales",
+  "location": "Tokyo",
+
+  "employees" : {
+    "emp_id"        :"4",
+  "name"           :"Bucky",
+  "job_title"       :"Sales man"
+}
+ }
